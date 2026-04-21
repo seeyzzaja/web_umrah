@@ -10,7 +10,7 @@ import Image from "next/image";
 import { motion } from "framer-motion";
 
 const WA_LINK =
-  "https://wa.me/628XXXXXXXXXX?text=Assalamu'alaikum,%20saya%20ingin%20bertanya%20tentang%20paket%20umroh";
+  "https://wa.me/085266318675?text=Assalamu'alaikum,%20saya%20ingin%20bertanya%20tentang%20paket%20umroh";
 
 export default function Page() {
   return (
